@@ -1,11 +1,11 @@
 # NAME: CATEGORY-GAMES
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-28 11:34:13
-# DOMAIN-SUFFIX: 971
+# UPDATED: 2026-11-29 11:44:41
+# DOMAIN-SUFFIX: 972
 # DOMAIN: 99
 # URL-REGEX: 4
-# TOTAL: 1074
+# TOTAL: 1075
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,17173.com
 DOMAIN-SUFFIX,17173cdn.com
@@ -792,6 +792,7 @@ DOMAIN-SUFFIX,sl916.com
 DOMAIN-SUFFIX,sledgehammergames.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,solidstate.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com

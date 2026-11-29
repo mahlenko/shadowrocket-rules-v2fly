@@ -1,11 +1,11 @@
 # NAME: CATEGORY-ENTERTAINMENT
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-28 11:34:13
-# DOMAIN-SUFFIX: 1883
+# UPDATED: 2026-11-29 11:44:41
+# DOMAIN-SUFFIX: 1884
 # DOMAIN: 289
 # URL-REGEX: 10
-# TOTAL: 2182
+# TOTAL: 2183
 URL-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
 URL-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
 URL-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
@@ -1579,6 +1579,7 @@ DOMAIN-SUFFIX,smotreshka.tv
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,snmc.io
 DOMAIN-SUFFIX,snowmiku.com
