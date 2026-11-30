@@ -1,10 +1,10 @@
 # NAME: CATEGORY-AI-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-10 10:56:39
-# DOMAIN-SUFFIX: 127
+# UPDATED: 2026-11-30 13:17:51
+# DOMAIN-SUFFIX: 131
 # DOMAIN: 2
-# TOTAL: 129
+# TOTAL: 133
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN,ai.zhaomi.cn
 DOMAIN-SUFFIX,aispeech.com
@@ -19,6 +19,9 @@ DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,butterfly-static.cn
 DOMAIN-SUFFIX,butterflyai.cn
 DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,chatterfly.tencent.com
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,clawhub-mirror.com
 DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN-SUFFIX,coze-dns-01.com
@@ -119,6 +122,7 @@ DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,trae.com.cn
 DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,workbuddy.cn
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaohuanxiong.com
 DOMAIN-SUFFIX,xiaomimimo.com
