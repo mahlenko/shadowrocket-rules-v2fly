@@ -1,9 +1,9 @@
 # NAME: CHINAMOBILE
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-01 10:18:19
-# DOMAIN-SUFFIX: 39
-# TOTAL: 39
+# UPDATED: 2026-12-01 20:45:47
+# DOMAIN-SUFFIX: 41
+# TOTAL: 41
 DOMAIN-SUFFIX,10086.cn
 DOMAIN-SUFFIX,139.com
 DOMAIN-SUFFIX,5gxcx.net
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,chinamobiledevice.com
 DOMAIN-SUFFIX,chinamobileltd.com
 DOMAIN-SUFFIX,cmcc-cs.cn
 DOMAIN-SUFFIX,cmdcxls.com
+DOMAIN-SUFFIX,cmecloud.cn
 DOMAIN-SUFFIX,cmft.com.cn
 DOMAIN-SUFFIX,cmicapm.com
 DOMAIN-SUFFIX,cmicrwx.cn
@@ -24,6 +25,7 @@ DOMAIN-SUFFIX,cmread.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cxzx10086.cn
 DOMAIN-SUFFIX,cytxl.com.cn
+DOMAIN-SUFFIX,ecpan.cn
 DOMAIN-SUFFIX,fetion-portal.com
 DOMAIN-SUFFIX,fetionpic.com
 DOMAIN-SUFFIX,fxltsbl.com

@@ -1,13 +1,15 @@
 # NAME: YOKAVERSE
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-05-23 10:07:37
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-01 20:45:48
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
 DOMAIN-SUFFIX,dobest.com
 DOMAIN-SUFFIX,langrenclub.com
+DOMAIN-SUFFIX,sanguosha.cn
 DOMAIN-SUFFIX,sanguosha.com
 DOMAIN-SUFFIX,xhlsgs.com
 DOMAIN-SUFFIX,xinwuji.com
+DOMAIN-SUFFIX,yokagames.com
 DOMAIN-SUFFIX,yokaverse.com
 DOMAIN-SUFFIX,zhuoyou.com

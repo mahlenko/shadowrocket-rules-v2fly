@@ -1,10 +1,10 @@
 # NAME: CATEGORY-MEDIA-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-19 11:24:15
-# DOMAIN-SUFFIX: 460
+# UPDATED: 2026-12-01 20:45:47
+# DOMAIN-SUFFIX: 463
 # DOMAIN: 1
-# TOTAL: 461
+# TOTAL: 464
 DOMAIN-SUFFIX,0033.cn
 DOMAIN-SUFFIX,10jqka.com.cn
 DOMAIN-SUFFIX,17173.com
@@ -64,6 +64,7 @@ DOMAIN-SUFFIX,ccreports.com.cn
 DOMAIN-SUFFIX,cctime.com
 DOMAIN-SUFFIX,cctv.cn
 DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cctv.com.cn
 DOMAIN-SUFFIX,cctv4g.com
 DOMAIN-SUFFIX,cctvlib.cn
 DOMAIN-SUFFIX,cctvlib.com.cn
@@ -103,6 +104,7 @@ DOMAIN-SUFFIX,cih-index.com
 DOMAIN-SUFFIX,citv.net.cn
 DOMAIN-SUFFIX,ckxx.net
 DOMAIN-SUFFIX,cls.cn
+DOMAIN-SUFFIX,cmgadx.com
 DOMAIN-SUFFIX,cneo.com.cn
 DOMAIN-SUFFIX,cnfol.com
 DOMAIN-SUFFIX,cnfolimg.com
@@ -448,6 +450,7 @@ DOMAIN-SUFFIX,ynet.cn
 DOMAIN-SUFFIX,ynet.com
 DOMAIN-SUFFIX,ynet.com.cn
 DOMAIN-SUFFIX,youth.cn
+DOMAIN-SUFFIX,yspapp.cn
 DOMAIN-SUFFIX,yundzh.com
 DOMAIN-SUFFIX,yunnan.cn
 DOMAIN-SUFFIX,yzwb.net

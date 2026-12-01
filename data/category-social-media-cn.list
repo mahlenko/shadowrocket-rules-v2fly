@@ -1,9 +1,9 @@
 # NAME: CATEGORY-SOCIAL-MEDIA-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-09-21 08:48:03
-# DOMAIN-SUFFIX: 54
-# TOTAL: 54
+# UPDATED: 2026-12-01 20:45:47
+# DOMAIN-SUFFIX: 57
+# TOTAL: 57
 DOMAIN-SUFFIX,baihe.com
 DOMAIN-SUFFIX,coolapk.com
 DOMAIN-SUFFIX,coolapkmarket.com
@@ -28,6 +28,7 @@ DOMAIN-SUFFIX,izuiyou.com
 DOMAIN-SUFFIX,jiayuan.com
 DOMAIN-SUFFIX,jike.city
 DOMAIN-SUFFIX,jikecdn.com
+DOMAIN-SUFFIX,jyimg.com
 DOMAIN-SUFFIX,laiyagushi.com
 DOMAIN-SUFFIX,maimai.cn
 DOMAIN-SUFFIX,meipian.cn
@@ -40,6 +41,7 @@ DOMAIN-SUFFIX,qianliaowang.com
 DOMAIN-SUFFIX,qlchat.com
 DOMAIN-SUFFIX,ruguoapp.com
 DOMAIN-SUFFIX,shihuo.cn
+DOMAIN-SUFFIX,shihuocdn.cn
 DOMAIN-SUFFIX,soulapp.cn
 DOMAIN-SUFFIX,tancdn.com
 DOMAIN-SUFFIX,tantanapp.com
@@ -49,6 +51,7 @@ DOMAIN-SUFFIX,tieba.com
 DOMAIN-SUFFIX,uboxs.com
 DOMAIN-SUFFIX,uneed.com
 DOMAIN-SUFFIX,uneedx.com
+DOMAIN-SUFFIX,vipbaihe.com
 DOMAIN-SUFFIX,vzuu.com
 DOMAIN-SUFFIX,xiaochuankeji.cn
 DOMAIN-SUFFIX,zastatic.com

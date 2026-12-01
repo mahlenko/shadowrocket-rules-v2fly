@@ -1,0 +1,13 @@
+# NAME: SKYWORTH
+# AUTHOR: Sergey Makhlenko
+# REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
+# UPDATED: 2026-12-01 20:45:48
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,coocaa.com
+DOMAIN-SUFFIX,coocaatv.com
+DOMAIN-SUFFIX,skyworth.com
+DOMAIN-SUFFIX,skyworthbox.com
+DOMAIN-SUFFIX,skyworthdigital.com
+DOMAIN-SUFFIX,skyworthiot.com
+DOMAIN-SUFFIX,xiaopaitech.com

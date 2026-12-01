@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-30 13:17:52
-# DOMAIN-SUFFIX: 24464
-# DOMAIN: 1439
+# UPDATED: 2026-12-01 20:45:48
+# DOMAIN-SUFFIX: 24473
+# DOMAIN: 1435
 # URL-REGEX: 158
-# TOTAL: 26061
+# TOTAL: 26066
 URL-REGEX,(^|\.)13mei[5-7]\.buzz$
 URL-REGEX,(^|\.)18j[efg]\.life$
 URL-REGEX,(^|\.)18jmttios[0-9]{2}\.com$
@@ -2170,6 +2170,7 @@ DOMAIN-SUFFIX,apple-store.cn
 DOMAIN-SUFFIX,apple-store.net
 DOMAIN-SUFFIX,apple-store.wang
 DOMAIN-SUFFIX,apple-studies.com
+DOMAIN-SUFFIX,apple-support.akadns.net
 DOMAIN,apple-tv-plus-press.apple.com
 DOMAIN-SUFFIX,apple-usa.net
 DOMAIN-SUFFIX,apple-watch.com.ru
@@ -2194,7 +2195,7 @@ DOMAIN-SUFFIX,apple.co.th
 DOMAIN-SUFFIX,apple.co.uk
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.af
-DOMAIN,apple.com.akadns.net
+DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,apple.com.au
 DOMAIN-SUFFIX,apple.com.bo
 DOMAIN-SUFFIX,apple.com.br
@@ -2202,6 +2203,7 @@ DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.com.co
 DOMAIN-SUFFIX,apple.com.de
 DOMAIN-SUFFIX,apple.com.do
+DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,apple.com.gr
 DOMAIN-SUFFIX,apple.com.gy
 DOMAIN-SUFFIX,apple.com.jm
@@ -5316,6 +5318,7 @@ DOMAIN-SUFFIX,ccstatic.org
 DOMAIN-SUFFIX,cdkworkshop.com
 DOMAIN-SUFFIX,cdmatech.com
 DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
 DOMAIN,cdn-cn.apple-mapkit.com
 DOMAIN,cdn-cn1.apple-mapkit.com
 DOMAIN,cdn-cn2.apple-mapkit.com
@@ -6025,7 +6028,6 @@ DOMAIN-SUFFIX,conair.me
 DOMAIN-SUFFIX,conan.xxx
 DOMAIN-SUFFIX,conda.io
 DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,configuration.apple.com
 DOMAIN,configuration.apple.com
 DOMAIN,configuration.apple.com.akadns.net
@@ -11895,7 +11897,9 @@ DOMAIN-SUFFIX,icloud-isupport.com
 DOMAIN-SUFFIX,icloud-sandbox.com
 DOMAIN-SUFFIX,icloud.ch
 DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.akadns.net
 DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud.com.edgekey.net
 DOMAIN-SUFFIX,icloud.de
 DOMAIN-SUFFIX,icloud.ee
 DOMAIN-SUFFIX,icloud.fi
@@ -14210,6 +14214,7 @@ DOMAIN-SUFFIX,lputil.com
 DOMAIN-SUFFIX,lqpjw.cyou
 DOMAIN-SUFFIX,lrfdsoftware.com
 DOMAIN-SUFFIX,lrysgee.xyz
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
 DOMAIN-SUFFIX,lsawards.com
 DOMAIN-SUFFIX,lsj2.shop
 DOMAIN-SUFFIX,lsj40.xyz
@@ -17427,6 +17432,7 @@ DOMAIN-SUFFIX,orgypornonly.com
 DOMAIN-SUFFIX,orgyxxxhub.com
 DOMAIN-SUFFIX,orientalasianporn.com
 DOMAIN,origin-a.akamaihd.net
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
 DOMAIN-SUFFIX,origin.com
 DOMAIN-SUFFIX,origin.tv
 DOMAIN-SUFFIX,originalhulu.com
@@ -18923,7 +18929,7 @@ DOMAIN-SUFFIX,puretaboo.com
 DOMAIN-SUFFIX,purextc.com
 DOMAIN-SUFFIX,puripuriunkomura.com
 DOMAIN-SUFFIX,pururin.to
-DOMAIN,push-apple.com.akadns.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,pushgrow.io
 DOMAIN-SUFFIX,pussy-pics.net
 DOMAIN-SUFFIX,pussy3dporn.com
@@ -24650,7 +24656,6 @@ DOMAIN,wwis-dubc1-vip99.adobe.com
 DOMAIN-SUFFIX,wwr-stardom.com
 DOMAIN-SUFFIX,wwtbam.com
 DOMAIN-SUFFIX,www-bestbuystores.com
-DOMAIN,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,www-facebook.com
 DOMAIN,www-google-analytics.l.google.com
 DOMAIN,www-googletagmanager.l.google.com

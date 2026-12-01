@@ -1,10 +1,13 @@
 # NAME: HAIER
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-05-23 10:07:37
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-01 20:45:48
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,casarte.com
 DOMAIN-SUFFIX,ehaier.com
 DOMAIN-SUFFIX,haier.com
 DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,haiercash.com
 DOMAIN-SUFFIX,haiersmarthomes.com
+DOMAIN-SUFFIX,leader.com.cn
