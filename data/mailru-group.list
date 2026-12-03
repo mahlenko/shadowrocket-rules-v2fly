@@ -1,10 +1,10 @@
 # NAME: MAILRU-GROUP
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-07-30 05:49:45
-# DOMAIN-SUFFIX: 252
+# UPDATED: 2026-12-03 01:56:11
+# DOMAIN-SUFFIX: 253
 # DOMAIN: 48
-# TOTAL: 300
+# TOTAL: 301
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN-SUFFIX,ad.mail.ru
@@ -303,5 +303,6 @@ DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
 DOMAIN,xray.mail.ru
 DOMAIN-SUFFIX,yaklass.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,youla.io
 DOMAIN-SUFFIX,youla.ru
