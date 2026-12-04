@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-03 01:56:11
-# DOMAIN-SUFFIX: 24477
+# UPDATED: 2026-12-04 04:04:29
+# DOMAIN-SUFFIX: 24478
 # DOMAIN: 1435
 # URL-REGEX: 158
-# TOTAL: 26070
+# TOTAL: 26071
 URL-REGEX,(^|\.)13mei[5-7]\.buzz$
 URL-REGEX,(^|\.)18j[efg]\.life$
 URL-REGEX,(^|\.)18jmttios[0-9]{2}\.com$
@@ -17849,6 +17849,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN,pba0.apple.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbiwebcontent.cn

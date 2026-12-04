@@ -1,10 +1,10 @@
 # NAME: CATEGORY-BANK-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-16 10:54:40
-# DOMAIN-SUFFIX: 355
+# UPDATED: 2026-12-04 04:04:28
+# DOMAIN-SUFFIX: 356
 # DOMAIN: 3
-# TOTAL: 358
+# TOTAL: 359
 DOMAIN-SUFFIX,2w.ru
 DOMAIN-SUFFIX,4c.ru
 DOMAIN-SUFFIX,4epenaxa.com
@@ -190,6 +190,7 @@ DOMAIN-SUFFIX,okbank.ru
 DOMAIN-SUFFIX,orbank.ru
 DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,payment.ru
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pervbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,pikhtabank.ru
