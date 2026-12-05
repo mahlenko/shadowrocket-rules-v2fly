@@ -1,10 +1,10 @@
 # NAME: CATEGORY-CN-EXPAT
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-01 20:45:46
-# DOMAIN-SUFFIX: 189
+# UPDATED: 2026-12-05 11:42:53
+# DOMAIN-SUFFIX: 191
 # DOMAIN: 2
-# TOTAL: 191
+# TOTAL: 193
 DOMAIN-SUFFIX,ae-rus.net
 DOMAIN-SUFFIX,aedns.ru
 DOMAIN-SUFFIX,aeplatform.ru
@@ -97,6 +97,7 @@ DOMAIN-SUFFIX,didiaustralia.blog
 DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,didimobility.co.jp
 DOMAIN-SUFFIX,dreamcast.hk
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,easebar.com
 DOMAIN-SUFFIX,emsec.hk
 DOMAIN-SUFFIX,esp32.com
@@ -114,6 +115,7 @@ DOMAIN-SUFFIX,gryphline.net
 DOMAIN-SUFFIX,hg-cdn.com
 DOMAIN-SUFFIX,hhtravel.com.tw
 DOMAIN-SUFFIX,hk.weibo.com
+DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,ibyteimg.com
 DOMAIN-SUFFIX,icbc-at.com

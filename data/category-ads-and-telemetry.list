@@ -1,11 +1,11 @@
 # NAME: CATEGORY-ADS-AND-TELEMETRY
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-19 11:24:14
+# UPDATED: 2026-12-05 11:42:53
 # DOMAIN-SUFFIX: 649
-# DOMAIN: 157
+# DOMAIN: 159
 # URL-REGEX: 1
-# TOTAL: 807
+# TOTAL: 809
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN-SUFFIX,2mdn-cn.net
@@ -572,6 +572,8 @@ DOMAIN-SUFFIX,neon.click
 DOMAIN,new-adv.ozon.ru
 DOMAIN-SUFFIX,nsclick.baidu.com
 DOMAIN-SUFFIX,nsclickvideo.baidu.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
