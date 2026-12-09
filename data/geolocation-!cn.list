@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-05 11:42:54
+# UPDATED: 2026-12-09 16:17:55
 # DOMAIN-SUFFIX: 24486
-# DOMAIN: 1437
+# DOMAIN: 1436
 # URL-REGEX: 158
-# TOTAL: 26081
+# TOTAL: 26080
 URL-REGEX,(^|\.)13mei[5-7]\.buzz$
 URL-REGEX,(^|\.)18j[efg]\.life$
 URL-REGEX,(^|\.)18jmttios[0-9]{2}\.com$
@@ -16847,13 +16847,9 @@ DOMAIN-SUFFIX,ntdvideo.tw
 DOMAIN-SUFFIX,ntdvn.com
 DOMAIN-SUFFIX,ntl.fyi
 DOMAIN-SUFFIX,ntnews.com.au
-DOMAIN,ntp-b.nist.gov
-DOMAIN,ntp-c.colorado.edu
-DOMAIN,ntp-d.nist.gov
 DOMAIN-SUFFIX,ntp-os01.ocn.ad.jp
 DOMAIN-SUFFIX,ntp-tk01.ocn.ad.jp
 DOMAIN-SUFFIX,ntp-tk02.ocn.ad.jp
-DOMAIN,ntp-wwv.nist.gov
 DOMAIN,ntp.aliyun.com
 DOMAIN-SUFFIX,ntp.dnsbalance.ring.gr.jp
 DOMAIN-SUFFIX,ntp.fiord.ru
@@ -16874,7 +16870,7 @@ DOMAIN,ntp.time.nl
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
 DOMAIN,ntp.ubuntu.com
-DOMAIN-SUFFIX,ntp.ufe.cz
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN,ntp1.aliyun.com
@@ -19105,6 +19101,8 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwapi.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
 DOMAIN-SUFFIX,qysg8.buzz
@@ -21361,6 +21359,7 @@ DOMAIN-SUFFIX,staxus.com
 DOMAIN-SUFFIX,stc-server.com
 DOMAIN-SUFFIX,stcroixmosquito.com
 DOMAIN-SUFFIX,stcroixmosquitoproject.com
+DOMAIN,stdtime.gov.hk
 DOMAIN-SUFFIX,stealthex.io
 DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steam-chat.com
@@ -22277,14 +22276,18 @@ DOMAIN,time.amazonaws.cn
 DOMAIN,time.apple.com
 DOMAIN,time.asia.apple.com
 DOMAIN,time.aws.com
+DOMAIN,time.chu.nrc.ca
 DOMAIN,time.cloudflare.com
 DOMAIN,time.euro.apple.com
 DOMAIN,time.facebook.com
 DOMAIN,time.google.com
 DOMAIN-SUFFIX,time.gov
+DOMAIN,time.hko.hk
 DOMAIN,time.izatcloud.net
 DOMAIN,time.nist.gov
-DOMAIN-SUFFIX,time.nrc.ca
+DOMAIN,time.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,time.windows.com
 DOMAIN,time.xtracloud.net
 DOMAIN,time1.facebook.com
@@ -23014,11 +23017,7 @@ DOMAIN-SUFFIX,usj.co.jp
 DOMAIN-SUFFIX,usocial.pro
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
-DOMAIN,ut1-time.colorado.edu
 DOMAIN,ut1-wwv.nist.gov
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN-SUFFIX,utdstc.com
 DOMAIN,uts-api.itunes.apple.com
 DOMAIN-SUFFIX,uug22.com
