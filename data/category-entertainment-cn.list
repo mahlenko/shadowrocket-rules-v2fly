@@ -1,11 +1,11 @@
 # NAME: CATEGORY-ENTERTAINMENT-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-01 20:45:47
-# DOMAIN-SUFFIX: 712
+# UPDATED: 2026-12-10 17:55:50
+# DOMAIN-SUFFIX: 719
 # DOMAIN: 22
 # URL-REGEX: 1
-# TOTAL: 735
+# TOTAL: 742
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,13a.com
@@ -87,10 +87,16 @@ DOMAIN-SUFFIX,acfunchina.com
 DOMAIN-SUFFIX,acfunchina.net
 DOMAIN-SUFFIX,activity-wbsj.com
 DOMAIN-SUFFIX,activity-zhendingtech.com
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
+DOMAIN-SUFFIX,ad.qingting.fm
+DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.tencentmusic.com
 DOMAIN-SUFFIX,adbehavior.ximalaya.com
 DOMAIN-SUFFIX,adbkwai.com
 DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
@@ -568,6 +574,7 @@ DOMAIN-SUFFIX,pptv.com
 DOMAIN-SUFFIX,qimao.com
 DOMAIN-SUFFIX,qingque.cn
 DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qingtingfm.com
 DOMAIN-SUFFIX,qishui.cn
 DOMAIN-SUFFIX,qishui.com
 DOMAIN-SUFFIX,qishui.com.cn
