@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-09 16:17:55
-# DOMAIN-SUFFIX: 24486
-# DOMAIN: 1436
+# UPDATED: 2026-12-12 17:56:36
+# DOMAIN-SUFFIX: 24488
+# DOMAIN: 1442
 # URL-REGEX: 158
-# TOTAL: 26080
+# TOTAL: 26088
 URL-REGEX,(^|\.)13mei[5-7]\.buzz$
 URL-REGEX,(^|\.)18j[efg]\.life$
 URL-REGEX,(^|\.)18jmttios[0-9]{2}\.com$
@@ -1264,6 +1264,8 @@ DOMAIN-SUFFIX,ai7995.site
 DOMAIN-SUFFIX,ai91porn.cc
 DOMAIN-SUFFIX,aiaa.org
 DOMAIN-SUFFIX,aiasahi.jp
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
@@ -1588,7 +1590,9 @@ DOMAIN-SUFFIX,alivevmax.com
 DOMAIN-SUFFIX,alivevue.com
 DOMAIN-SUFFIX,aljazeera.com
 DOMAIN-SUFFIX,aljazeera.net
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,all-sex-links.com
 DOMAIN-SUFFIX,all3dsexpics.com
@@ -2018,7 +2022,9 @@ DOMAIN-SUFFIX,anthropic.team
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,antiphishing.nl
 DOMAIN-SUFFIX,antiphishing.ru
 DOMAIN-SUFFIX,antspace.dev
@@ -19102,6 +19108,7 @@ DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwapi.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
@@ -24154,6 +24161,7 @@ DOMAIN-SUFFIX,webcamjackers.com
 DOMAIN-SUFFIX,webcammedellin.co
 DOMAIN-SUFFIX,webcams.tv
 DOMAIN-SUFFIX,webcamtubexxx.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,webcitation.org
 DOMAIN-SUFFIX,webex.ca
