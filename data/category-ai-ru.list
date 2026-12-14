@@ -1,9 +1,9 @@
 # NAME: CATEGORY-AI-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-25 12:29:34
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-14 18:55:08
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
 DOMAIN-SUFFIX,aiesa.ru
 DOMAIN-SUFFIX,alice.yandex.net
 DOMAIN-SUFFIX,alice.yandex.ru
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,devmachine.ai
 DOMAIN-SUFFIX,gerwin.io
 DOMAIN-SUFFIX,giga.chat
 DOMAIN-SUFFIX,gptunnel.ru
+DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,polza.ai
 DOMAIN-SUFFIX,robotext.io
 DOMAIN-SUFFIX,rugpt.io

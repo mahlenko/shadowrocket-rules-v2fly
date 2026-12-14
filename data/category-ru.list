@@ -1,10 +1,10 @@
 # NAME: CATEGORY-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-04 04:04:29
-# DOMAIN-SUFFIX: 2221
+# UPDATED: 2026-12-14 18:55:09
+# DOMAIN-SUFFIX: 2230
 # DOMAIN: 236
-# TOTAL: 2457
+# TOTAL: 2466
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
 DOMAIN,1l-hit.mail.ru
@@ -133,6 +133,7 @@ DOMAIN-SUFFIX,albank.ru
 DOMAIN-SUFFIX,alefbank.com
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,algoritmika.org
@@ -563,6 +564,9 @@ DOMAIN-SUFFIX,eapteka.ru
 DOMAIN-SUFFIX,ebs.ru
 DOMAIN-SUFFIX,edadeal.ru
 DOMAIN,edge.geo.kaspersky.com
+DOMAIN-SUFFIX,edna.id
+DOMAIN-SUFFIX,edna.io
+DOMAIN-SUFFIX,edna.ru
 DOMAIN-SUFFIX,edu-74.ru
 DOMAIN-SUFFIX,edu.ru
 DOMAIN,edu.tinkoff.ru
@@ -1027,6 +1031,7 @@ DOMAIN-SUFFIX,kurganobl.ru
 DOMAIN-SUFFIX,kursk.ru
 DOMAIN-SUFFIX,kurskduma.ru
 DOMAIN-SUFFIX,kuzbank.ru
+DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,lamoda.ru
 DOMAIN-SUFFIX,lanta.ru
 DOMAIN-SUFFIX,lenobl.ru
@@ -1860,6 +1865,7 @@ DOMAIN-SUFFIX,t-investlab.ru
 DOMAIN-SUFFIX,t-j.ru
 DOMAIN-SUFFIX,t-ofp.ru
 DOMAIN-SUFFIX,t-pulse.ru
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,t-static.ru
 DOMAIN-SUFFIX,t-stekovka.ru
 DOMAIN-SUFFIX,t-tech.dev
@@ -1896,6 +1902,7 @@ DOMAIN-SUFFIX,taxiguru.org
 DOMAIN-SUFFIX,taxitax.org
 DOMAIN-SUFFIX,taxsee.com
 DOMAIN-SUFFIX,tb-esim.ru
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tconf.ru
@@ -1937,6 +1944,7 @@ DOMAIN-SUFFIX,tinsurance.ru
 DOMAIN-SUFFIX,tinsurancefuture.ru
 DOMAIN-SUFFIX,tips.tips
 DOMAIN-SUFFIX,tischenko.su
+DOMAIN-SUFFIX,tiwi.pro
 DOMAIN-SUFFIX,tkbbank.ru
 DOMAIN-SUFFIX,tmiaf.ru
 DOMAIN-SUFFIX,tochka-tech.com
@@ -1946,6 +1954,7 @@ DOMAIN-SUFFIX,tokenator.top
 DOMAIN-SUFFIX,tom.ru
 DOMAIN-SUFFIX,tomedu.ru
 DOMAIN-SUFFIX,tomsk.ru
+DOMAIN-SUFFIX,tomyo.app
 DOMAIN-SUFFIX,top-fwz1.mail.ru
 DOMAIN,top-staging.mail.ru
 DOMAIN-SUFFIX,toyota-bank.ru
