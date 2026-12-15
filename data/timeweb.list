@@ -1,11 +1,16 @@
 # NAME: TIMEWEB
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-10-18 07:55:35
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-15 22:52:55
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
+DOMAIN-SUFFIX,tw1.ru
+DOMAIN-SUFFIX,tw1.su
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcstorage.ru
+DOMAIN-SUFFIX,webtm.ru

@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-14 18:55:09
-# DOMAIN-SUFFIX: 24492
+# UPDATED: 2026-12-15 22:52:55
+# DOMAIN-SUFFIX: 24501
 # DOMAIN: 1442
-# URL-REGEX: 158
-# TOTAL: 26092
+# URL-REGEX: 157
+# TOTAL: 26100
 URL-REGEX,(^|\.)13mei[5-7]\.buzz$
 URL-REGEX,(^|\.)18j[efg]\.life$
 URL-REGEX,(^|\.)18jmttios[0-9]{2}\.com$
@@ -713,7 +713,6 @@ DOMAIN-SUFFIX,9to5toys.com
 DOMAIN-SUFFIX,9xav.cc
 DOMAIN-SUFFIX,9xlove.xyz
 DOMAIN-SUFFIX,9zipai.net
-URL-REGEX,^(.+\.)*zh\.okaapps\.com$
 URL-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$
 URL-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
 URL-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
@@ -7342,6 +7341,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN,doubleclick.net
 DOMAIN-SUFFIX,doufurufabu.xyz
@@ -22318,6 +22318,7 @@ DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,timestamp.apple.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,timi1.me
@@ -22723,8 +22724,11 @@ DOMAIN-SUFFIX,tvmost.com.hk
 DOMAIN-SUFFIX,tvnaviweb.jp
 DOMAIN-SUFFIX,tvoyodbo.online
 DOMAIN-SUFFIX,tvpromise.com
+DOMAIN-SUFFIX,tw1.ru
+DOMAIN-SUFFIX,tw1.su
 DOMAIN-SUFFIX,tw985.com
 DOMAIN-SUFFIX,twavking.com
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twca.com.tw
 DOMAIN-SUFFIX,twcomix.com
 DOMAIN-SUFFIX,twcstorage.ru
@@ -22933,6 +22937,7 @@ DOMAIN-SUFFIX,uncensoredhentai.xxx
 DOMAIN-SUFFIX,uncensoredsexparties.com
 DOMAIN-SUFFIX,underhentai.net
 DOMAIN-SUFFIX,underlords.com
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,unext-info.jp
 DOMAIN-SUFFIX,unext.co.jp
 DOMAIN-SUFFIX,unext.jp
@@ -24210,6 +24215,7 @@ DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,webpkgcache.com
 DOMAIN-SUFFIX,webrtc.org
 DOMAIN-SUFFIX,website-files.com
+DOMAIN-SUFFIX,webtm.ru
 DOMAIN-SUFFIX,webtoons.com
 DOMAIN-SUFFIX,webtoonscorp.com
 DOMAIN-SUFFIX,webtype.com
@@ -25710,6 +25716,7 @@ DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,youtrannytube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae
@@ -25991,6 +25998,7 @@ DOMAIN-SUFFIX,zert.ch
 DOMAIN-SUFFIX,zettai-ero.com
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
+DOMAIN-SUFFIX,zh.okaapps.com
 DOMAIN-SUFFIX,zh99.net
 DOMAIN-SUFFIX,zhaimankan.com
 DOMAIN-SUFFIX,zhainanjidi.xyz

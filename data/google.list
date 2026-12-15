@@ -1,11 +1,11 @@
 # NAME: GOOGLE
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-14 18:55:09
-# DOMAIN-SUFFIX: 887
+# UPDATED: 2026-12-15 22:52:55
+# DOMAIN-SUFFIX: 889
 # DOMAIN: 245
 # URL-REGEX: 2
-# TOTAL: 1134
+# TOTAL: 1136
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,1ucrs.com
@@ -259,6 +259,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN,doubleclick.net
 DOMAIN,download.mlcc.google.com
@@ -969,6 +970,7 @@ DOMAIN-SUFFIX,xn--qcka1pmc
 DOMAIN-SUFFIX,xplr.co
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

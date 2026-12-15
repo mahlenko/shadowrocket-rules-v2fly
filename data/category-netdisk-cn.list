@@ -1,9 +1,9 @@
 # NAME: CATEGORY-NETDISK-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-07-09 06:50:53
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-15 22:52:54
+# DOMAIN-SUFFIX: 90
+# TOTAL: 90
 DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115cdn.com
 DOMAIN-SUFFIX,115cdn.net
@@ -30,7 +30,6 @@ DOMAIN-SUFFIX,123957.com
 DOMAIN-SUFFIX,123pan.cn
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123panpay.com
-DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.cloud
 DOMAIN-SUFFIX,aliyundrive.com

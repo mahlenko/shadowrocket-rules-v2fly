@@ -1,16 +1,15 @@
 # NAME: CATEGORY-ADS
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-10 17:55:50
-# DOMAIN-SUFFIX: 589
+# UPDATED: 2026-12-15 22:52:53
+# DOMAIN-SUFFIX: 588
 # DOMAIN: 135
 # URL-REGEX: 1
-# TOTAL: 725
+# TOTAL: 724
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,2mdn.net
-DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,51y5.net
 URL-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 DOMAIN-SUFFIX,a.adtng.com
@@ -306,7 +305,6 @@ DOMAIN-SUFFIX,cupid.iqiyi.com
 DOMAIN-SUFFIX,cxhub.ru
 DOMAIN-SUFFIX,da.hunantv.com
 DOMAIN-SUFFIX,da.mgtv.com
-DOMAIN-SUFFIX,data.flurry.com
 DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
@@ -319,6 +317,7 @@ DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,drmcmm.baidu.com
 DOMAIN-SUFFIX,dt.dbankcloud.ru
