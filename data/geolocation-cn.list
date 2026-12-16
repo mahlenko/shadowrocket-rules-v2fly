@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-15 22:52:55
-# DOMAIN-SUFFIX: 5730
+# UPDATED: 2026-12-16 14:08:34
+# DOMAIN-SUFFIX: 5733
 # DOMAIN: 64
 # URL-REGEX: 3
-# TOTAL: 5797
+# TOTAL: 5800
 URL-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 URL-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 DOMAIN-SUFFIX,0033.cn
@@ -622,6 +622,7 @@ DOMAIN-SUFFIX,appjiagu.com
 DOMAIN-SUFFIX,apple.www.letv.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,appracle.com
 DOMAIN-SUFFIX,appsimg.com
 DOMAIN-SUFFIX,appvipshop.com
@@ -3573,6 +3574,7 @@ DOMAIN-SUFFIX,mmbang.info
 DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mndqlib.net
 DOMAIN-SUFFIX,mnw.cn
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobads-logs.baidu.com
 DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
@@ -4588,6 +4590,7 @@ DOMAIN-SUFFIX,t1y5.com
 DOMAIN-SUFFIX,t3go.cn
 DOMAIN-SUFFIX,t8tms.com
 DOMAIN-SUFFIX,t9tms.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tacool.com
 DOMAIN-SUFFIX,tadu.com
 DOMAIN-SUFFIX,tai3.cn
