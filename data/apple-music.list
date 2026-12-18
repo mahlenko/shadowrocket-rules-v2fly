@@ -1,10 +1,11 @@
 # NAME: APPLE-MUSIC
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-07-09 06:50:53
+# UPDATED: 2026-12-18 09:21:46
 # DOMAIN-SUFFIX: 11
-# DOMAIN: 7
-# TOTAL: 18
+# DOMAIN: 8
+# TOTAL: 19
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN-SUFFIX,applemusic.berlin

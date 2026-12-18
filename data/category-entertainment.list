@@ -1,11 +1,11 @@
 # NAME: CATEGORY-ENTERTAINMENT
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-15 22:52:54
+# UPDATED: 2026-12-18 09:21:46
 # DOMAIN-SUFFIX: 1885
-# DOMAIN: 289
+# DOMAIN: 291
 # URL-REGEX: 10
-# TOTAL: 2184
+# TOTAL: 2186
 URL-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
 URL-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
 URL-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
@@ -109,6 +109,7 @@ DOMAIN-SUFFIX,amediateka.ru
 DOMAIN-SUFFIX,amiibo.com
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,amp-api.podcasts.apple.com
@@ -1537,6 +1538,7 @@ DOMAIN-SUFFIX,rutubelist.ru
 DOMAIN-SUFFIX,rym.fm
 DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,saiganak.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,scc-hamivideo.cdn.hinet.net
 DOMAIN,scc.ott.hinet.net
 DOMAIN-SUFFIX,scdn.co
