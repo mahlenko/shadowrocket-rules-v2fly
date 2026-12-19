@@ -1,10 +1,10 @@
 # NAME: CATEGORY-ECOMMERCE
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-22 10:59:12
-# DOMAIN-SUFFIX: 1292
+# UPDATED: 2026-12-19 09:00:14
+# DOMAIN-SUFFIX: 1294
 # DOMAIN: 39
-# TOTAL: 1331
+# TOTAL: 1333
 DOMAIN-SUFFIX,21centuryaccess.com
 DOMAIN-SUFFIX,24.place
 DOMAIN-SUFFIX,4ebaytraders.com
@@ -608,6 +608,8 @@ DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,goldnikeclub.com
 DOMAIN-SUFFIX,gonike.com
 DOMAIN,google-analytics-suite.ozon.ru
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,gscanada.info
 DOMAIN-SUFFIX,gsccdn.com
 DOMAIN-SUFFIX,gslink.us
