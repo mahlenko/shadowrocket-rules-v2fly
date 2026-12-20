@@ -1,11 +1,11 @@
 # NAME: CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-19 09:00:14
-# DOMAIN-SUFFIX: 5778
+# UPDATED: 2026-12-20 09:12:16
+# DOMAIN-SUFFIX: 5785
 # DOMAIN: 64
 # URL-REGEX: 3
-# TOTAL: 5845
+# TOTAL: 5852
 URL-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 URL-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 DOMAIN-SUFFIX,0033.cn
@@ -2402,6 +2402,7 @@ DOMAIN-SUFFIX,hisilicon.com.cn
 DOMAIN-SUFFIX,hismarttv.com
 DOMAIN-SUFFIX,hitevision-solutions.com
 DOMAIN-SUFFIX,hitv.com
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiyd.com
 DOMAIN-SUFFIX,hjapi.com
 DOMAIN-SUFFIX,hjfile.cn
@@ -3446,6 +3447,7 @@ DOMAIN-SUFFIX,mapbar.com
 DOMAIN-SUFFIX,markji.com
 DOMAIN-SUFFIX,marscode.cn
 DOMAIN-SUFFIX,marscode.com.cn
+DOMAIN-SUFFIX,marvis.qq.com
 DOMAIN-SUFFIX,mashangfangxin.com
 DOMAIN-SUFFIX,matpool.com
 DOMAIN-SUFFIX,matpool.net
@@ -3559,6 +3561,8 @@ DOMAIN-SUFFIX,mihuashi.com
 DOMAIN-SUFFIX,mijisou.com
 DOMAIN-SUFFIX,mikecrm.com
 DOMAIN-SUFFIX,mil.cn
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,minapp.com
 DOMAIN-SUFFIX,mindspore.cn
 DOMAIN-SUFFIX,mingxuan.store
@@ -4517,6 +4521,7 @@ DOMAIN-SUFFIX,stcn.com
 DOMAIN-SUFFIX,stdaily.com
 DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stkfanli.com
 DOMAIN-SUFFIX,sto-express.cn
 DOMAIN-SUFFIX,sto-express.com
@@ -4923,6 +4928,7 @@ DOMAIN-SUFFIX,uniscan.cn
 DOMAIN-SUFFIX,unisdigital.com
 DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,uniswdc.com
 DOMAIN-SUFFIX,unity.cn
@@ -5077,6 +5083,7 @@ DOMAIN-SUFFIX,wenxiaozhan.cn
 DOMAIN-SUFFIX,wenxiaozhan.com
 DOMAIN-SUFFIX,wenxiaozhan.net
 DOMAIN-SUFFIX,wenxin-ge.com
+DOMAIN-SUFFIX,wenxin.baidu.com
 DOMAIN-SUFFIX,west.cn
 DOMAIN-SUFFIX,west95582.com
 DOMAIN-SUFFIX,weui.io
@@ -5476,7 +5483,6 @@ DOMAIN-SUFFIX,yiwan.com
 DOMAIN-SUFFIX,yiwanzhushou.com
 DOMAIN-SUFFIX,yixc.com
 DOMAIN-SUFFIX,yixi.tv
-DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yiyouliao.com
 DOMAIN-SUFFIX,yizhibo.com
 DOMAIN-SUFFIX,yjbys.com
@@ -5611,6 +5617,7 @@ DOMAIN-SUFFIX,yunshipei.com
 DOMAIN-SUFFIX,yunxi.tv
 DOMAIN-SUFFIX,yunxiao.com
 DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhuxue.com
 DOMAIN-SUFFIX,yupao.com
 DOMAIN-SUFFIX,yupaowang.com

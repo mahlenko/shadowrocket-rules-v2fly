@@ -1,10 +1,10 @@
 # NAME: CATEGORY-AI-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-16 14:08:33
-# DOMAIN-SUFFIX: 131
+# UPDATED: 2026-12-20 09:12:16
+# DOMAIN-SUFFIX: 138
 # DOMAIN: 2
-# TOTAL: 133
+# TOTAL: 140
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN,ai.zhaomi.cn
 DOMAIN-SUFFIX,aispeech.com
@@ -62,6 +62,7 @@ DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,hi-butterfly.cn
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,instreet.com
 DOMAIN-SUFFIX,kakaxing.com
@@ -76,6 +77,7 @@ DOMAIN-SUFFIX,linka2a.net
 DOMAIN-SUFFIX,maoxiangai.com
 DOMAIN-SUFFIX,marscode.cn
 DOMAIN-SUFFIX,marscode.com.cn
+DOMAIN-SUFFIX,marvis.qq.com
 DOMAIN-SUFFIX,mcbaas.work
 DOMAIN-SUFFIX,mcdemo.show
 DOMAIN-SUFFIX,mchost.guru
@@ -86,6 +88,8 @@ DOMAIN-SUFFIX,metaso.cn
 DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,miaoda.cn
 DOMAIN-SUFFIX,miaoyanai.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,myparallelstory.com
@@ -112,6 +116,7 @@ DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,skillhub.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,tcwqqdy.guru
@@ -121,6 +126,8 @@ DOMAIN-SUFFIX,tongyi.com
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,trae.com.cn
 DOMAIN-SUFFIX,trae.guru
+DOMAIN-SUFFIX,unisound.com
+DOMAIN-SUFFIX,wenxin.baidu.com
 DOMAIN-SUFFIX,workbuddy.cn
 DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,xiaoaiassist.com
@@ -129,10 +136,10 @@ DOMAIN-SUFFIX,xiaomimimo.com
 DOMAIN-SUFFIX,xiezuocat.com
 DOMAIN-SUFFIX,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,xingyeai.com
-DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yoma.cn
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yzsgo.com
 DOMAIN-SUFFIX,z.ai
 DOMAIN-SUFFIX,zhiexa.com
