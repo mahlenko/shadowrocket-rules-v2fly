@@ -1,10 +1,10 @@
 # NAME: CATEGORY-ENTERTAINMENT-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-10-29 09:44:08
-# DOMAIN-SUFFIX: 33
+# UPDATED: 2026-12-21 10:20:17
+# DOMAIN-SUFFIX: 34
 # DOMAIN: 2
-# TOTAL: 35
+# TOTAL: 36
 DOMAIN-SUFFIX,24h.tv
 DOMAIN-SUFFIX,amediateka.ru
 DOMAIN-SUFFIX,beeline.tv
@@ -38,5 +38,6 @@ DOMAIN-SUFFIX,start.ru
 DOMAIN-SUFFIX,trbcdn.net
 DOMAIN-SUFFIX,tvigle.ru
 DOMAIN-SUFFIX,viju.ru
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,wink.am
 DOMAIN-SUFFIX,wink.ru
