@@ -1,10 +1,10 @@
 # NAME: CATEGORY-PUBLIC-TRACKER
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-29 11:44:42
+# UPDATED: 2026-12-24 10:01:11
 # DOMAIN-SUFFIX: 72
-# DOMAIN: 190
-# TOTAL: 262
+# DOMAIN: 197
+# TOTAL: 269
 DOMAIN-SUFFIX,004430.xyz
 DOMAIN-SUFFIX,0123456789nonexistent.com
 DOMAIN,0d.kebhana.mx
@@ -45,6 +45,10 @@ DOMAIN-SUFFIX,demonii.com
 DOMAIN-SUFFIX,demonii.si
 DOMAIN-SUFFIX,dgj055.icu
 DOMAIN,dht.bt251.com
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
 DOMAIN-SUFFIX,dler.com
 DOMAIN-SUFFIX,dler.org
 DOMAIN-SUFFIX,ehtracker.org
@@ -110,6 +114,9 @@ DOMAIN,retracker.spark-rostov.ru
 DOMAIN,retracker.telecom.by
 DOMAIN,retracker.x2k.ru
 DOMAIN,retracker01-msk-virt.corbina.net
+DOMAIN,router.bittorrent.com
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN-SUFFIX,searchtor.to
 DOMAIN-SUFFIX,seeders-paradise.org
 DOMAIN,seedpeer.net
