@@ -1,27 +1,30 @@
 # NAME: CATEGORY-AI-CHAT-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-20 09:12:16
-# DOMAIN-SUFFIX: 205
-# DOMAIN: 45
+# UPDATED: 2026-12-25 10:08:32
+# DOMAIN-SUFFIX: 199
+# DOMAIN: 54
 # URL-REGEX: 1
-# TOTAL: 251
+# TOTAL: 254
 URL-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 DOMAIN-SUFFIX,agentclientprotocol.com
-DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
@@ -119,7 +122,7 @@ DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
-DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
@@ -127,7 +130,7 @@ DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -151,7 +154,7 @@ DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
@@ -220,14 +223,14 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN-SUFFIX,pplx.ai
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,sider.ai

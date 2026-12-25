@@ -1,10 +1,10 @@
 # NAME: CATEGORY-CRYPTOCURRENCY
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-05 11:42:54
-# DOMAIN-SUFFIX: 239
+# UPDATED: 2026-12-25 10:08:33
+# DOMAIN-SUFFIX: 240
 # DOMAIN: 8
-# TOTAL: 247
+# TOTAL: 248
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
 DOMAIN-SUFFIX,asproex.com
@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz

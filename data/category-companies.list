@@ -1,11 +1,11 @@
 # NAME: CATEGORY-COMPANIES
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-20 09:12:16
-# DOMAIN-SUFFIX: 7719
-# DOMAIN: 986
+# UPDATED: 2026-12-25 10:08:33
+# DOMAIN-SUFFIX: 7713
+# DOMAIN: 995
 # URL-REGEX: 6
-# TOTAL: 8711
+# TOTAL: 8714
 URL-REGEX,.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 URL-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 URL-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
@@ -315,13 +315,14 @@ DOMAIN-SUFFIX,affinity.studio
 DOMAIN-SUFFIX,aggresmart.com
 DOMAIN-SUFFIX,ai-robotics.gmo
 DOMAIN-SUFFIX,ai-web3.gmo
-DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,air-watch.com
 DOMAIN-SUFFIX,airgonetworks.com
@@ -335,7 +336,7 @@ DOMAIN-SUFFIX,airtunes.info
 DOMAIN-SUFFIX,airtunes.net
 DOMAIN-SUFFIX,airwatchexpress.com
 DOMAIN-SUFFIX,airwatchqa.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aka.ms
@@ -415,6 +416,8 @@ DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN-SUFFIX,allizom.net
 DOMAIN-SUFFIX,allizom.org
 DOMAIN-SUFFIX,alphassl.com
@@ -3579,7 +3582,7 @@ DOMAIN-SUFFIX,geforce.co.kr
 DOMAIN-SUFFIX,geforce.co.uk
 DOMAIN-SUFFIX,geforce.com
 DOMAIN-SUFFIX,geforce.com.tw
-DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemfire.net
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
@@ -3589,7 +3592,7 @@ DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genetic-technologies.am
 DOMAIN-SUFFIX,geneticconstructor.com
 DOMAIN-SUFFIX,genotek.am
@@ -5243,7 +5246,7 @@ DOMAIN-SUFFIX,kynogon.com
 DOMAIN-SUFFIX,l-msedge.net
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,lanternal.com
 DOMAIN-SUFFIX,lasersawapp.com
 DOMAIN-SUFFIX,latampartneruniversity.com
@@ -6519,7 +6522,7 @@ DOMAIN-SUFFIX,printspots.com
 DOMAIN-SUFFIX,printspots.net
 DOMAIN-SUFFIX,prismlive.com
 DOMAIN-SUFFIX,privacysandbox.com
-DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,probe.siri.apple.com
 DOMAIN,prod-controlbe.floonet.goog
 DOMAIN,prod-databe.floonet.goog
@@ -6737,7 +6740,7 @@ DOMAIN-SUFFIX,revolv.com
 DOMAIN-SUFFIX,ridepenguin.com
 DOMAIN,rink.hockeyapp.net
 DOMAIN-SUFFIX,rk.com
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,robobat.com
 DOMAIN-SUFFIX,robotoffice.com
 DOMAIN-SUFFIX,rocksdb.com

@@ -1,10 +1,10 @@
 # NAME: CATEGORY-FORUMS
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-10 10:56:39
-# DOMAIN-SUFFIX: 112
+# UPDATED: 2026-12-25 10:08:33
+# DOMAIN-SUFFIX: 113
 # DOMAIN: 2
-# TOTAL: 114
+# TOTAL: 115
 DOMAIN-SUFFIX,18p2p.com
 DOMAIN-SUFFIX,22112211.xyz
 DOMAIN-SUFFIX,2ch.hk
@@ -98,6 +98,7 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditspace.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditstatus.com
+DOMAIN-SUFFIX,reddituploads.com
 DOMAIN-SUFFIX,rutracker.cc
 DOMAIN-SUFFIX,rutracker.cr
 DOMAIN-SUFFIX,rutracker.me
