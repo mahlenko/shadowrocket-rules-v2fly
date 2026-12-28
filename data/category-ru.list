@@ -1,10 +1,10 @@
 # NAME: CATEGORY-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-25 10:08:33
-# DOMAIN-SUFFIX: 2239
+# UPDATED: 2026-12-28 11:05:59
+# DOMAIN-SUFFIX: 2240
 # DOMAIN: 236
-# TOTAL: 2475
+# TOTAL: 2476
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
@@ -1302,6 +1302,7 @@ DOMAIN-SUFFIX,oknovrossiu.ru
 DOMAIN-SUFFIX,okolo.app
 DOMAIN-SUFFIX,oktadm.ru
 DOMAIN-SUFFIX,oktech.ru
+DOMAIN-SUFFIX,omgtu.ru
 DOMAIN-SUFFIX,oms.karelia.ru
 DOMAIN-SUFFIX,omsk.ru
 DOMAIN-SUFFIX,omskportal.ru

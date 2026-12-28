@@ -1,10 +1,10 @@
 # NAME: GOOGLE-GEMINI
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-25 10:08:33
-# DOMAIN-SUFFIX: 30
-# DOMAIN: 31
-# TOTAL: 61
+# UPDATED: 2026-12-28 11:05:59
+# DOMAIN-SUFFIX: 31
+# DOMAIN: 32
+# TOTAL: 63
 DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
@@ -63,6 +63,8 @@ DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,stitch.google.com
+DOMAIN,stitch.googleapis.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
