@@ -1,10 +1,10 @@
 # NAME: APPLE
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-18 09:21:46
+# UPDATED: 2026-12-29 10:42:28
 # DOMAIN-SUFFIX: 1455
-# DOMAIN: 253
-# TOTAL: 1708
+# DOMAIN: 254
+# TOTAL: 1709
 DOMAIN-SUFFIX,100beatscheap.com
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
@@ -896,6 +896,7 @@ DOMAIN-SUFFIX,desktopmovies.org
 DOMAIN-SUFFIX,developer-advisor.com
 DOMAIN-SUFFIX,developer.apple.com
 DOMAIN-SUFFIX,developerservices2.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN-SUFFIX,device-manager.us
 DOMAIN-SUFFIX,devimages-cdn.apple.com
 DOMAIN,devimages-cdn.apple.com

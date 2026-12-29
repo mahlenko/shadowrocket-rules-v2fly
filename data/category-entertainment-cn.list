@@ -1,11 +1,11 @@
 # NAME: CATEGORY-ENTERTAINMENT-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-10 17:55:50
-# DOMAIN-SUFFIX: 719
+# UPDATED: 2026-12-29 10:42:28
+# DOMAIN-SUFFIX: 730
 # DOMAIN: 22
 # URL-REGEX: 1
-# TOTAL: 742
+# TOTAL: 753
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,13a.com
@@ -116,6 +116,12 @@ DOMAIN-SUFFIX,ali213.net
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,aliwx.com.cn
 DOMAIN-SUFFIX,aliwx.net
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsapp.cn
+DOMAIN-SUFFIX,allsaintsm.com
+DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
@@ -125,6 +131,11 @@ DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,apple.www.letv.com
 DOMAIN-SUFFIX,arcaea.cn
 DOMAIN-SUFFIX,ark.letv.com
+DOMAIN-SUFFIX,asofme.cn
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.cn
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,astral-vector.com
 DOMAIN-SUFFIX,atianqi.com
 DOMAIN-SUFFIX,awemeughun.com

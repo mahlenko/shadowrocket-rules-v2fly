@@ -1,10 +1,10 @@
 # NAME: CATEGORY-COMMUNICATION
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-10-21 08:26:36
-# DOMAIN-SUFFIX: 158
+# UPDATED: 2026-12-29 10:42:28
+# DOMAIN-SUFFIX: 159
 # DOMAIN: 2
-# TOTAL: 160
+# TOTAL: 161
 DOMAIN-SUFFIX,adsgram.ai
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
@@ -125,6 +125,7 @@ DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,slackcertified.com
 DOMAIN-SUFFIX,slackdemo.com
 DOMAIN-SUFFIX,slackhq.com
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,teamspeak-services.com

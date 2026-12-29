@@ -1,10 +1,10 @@
 # NAME: CATEGORY-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-28 11:05:59
-# DOMAIN-SUFFIX: 2240
+# UPDATED: 2026-12-29 10:42:28
+# DOMAIN-SUFFIX: 2252
 # DOMAIN: 236
-# TOTAL: 2476
+# TOTAL: 2488
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
@@ -323,6 +323,7 @@ DOMAIN-SUFFIX,blanc.ru
 DOMAIN-SUFFIX,bm-bank.ru
 DOMAIN-SUFFIX,bmwbank.ru
 DOMAIN-SUFFIX,boc.ru
+DOMAIN-SUFFIX,bonuscake.ru
 DOMAIN-SUFFIX,book-catalog.ru
 DOMAIN-SUFFIX,book1917.live
 DOMAIN-SUFFIX,booking-tec.ru
@@ -618,6 +619,7 @@ DOMAIN-SUFFIX,esrt.website
 DOMAIN-SUFFIX,etna.ai
 DOMAIN-SUFFIX,etradebook.ru
 DOMAIN-SUFFIX,eurasiadaily.su
+DOMAIN-SUFFIX,eventtrace.ru
 DOMAIN-SUFFIX,evrasia.rest
 DOMAIN-SUFFIX,evrofinance.ru
 DOMAIN-SUFFIX,ewisdom.us.kg
@@ -1044,6 +1046,7 @@ DOMAIN-SUFFIX,lenta.tech
 DOMAIN-SUFFIX,lerna.ru
 DOMAIN-SUFFIX,letai.ru
 DOMAIN-SUFFIX,lexgarant.com
+DOMAIN-SUFFIX,li.ru
 DOMAIN-SUFFIX,lifestyle-tec.ru
 DOMAIN-SUFFIX,ligadobra.ru
 DOMAIN-SUFFIX,ligastavok-csr.ru
@@ -1051,6 +1054,7 @@ DOMAIN-SUFFIX,ligastavok.ru
 DOMAIN-SUFFIX,lipetsk.ru
 DOMAIN-SUFFIX,list.ru
 DOMAIN-SUFFIX,litres.ru
+DOMAIN-SUFFIX,liveinternet.ru
 DOMAIN-SUFFIX,lockobank.ru
 DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN,log.strm.yandex.ru
@@ -1086,6 +1090,8 @@ DOMAIN-SUFFIX,mcs.st
 DOMAIN-SUFFIX,mcx.ru
 DOMAIN,mdr.ksn.kaspersky-labs.com
 DOMAIN-SUFFIX,medflex.ru
+DOMAIN-SUFFIX,mediametrics.ru
+DOMAIN-SUFFIX,mediascope.net
 DOMAIN-SUFFIX,mediumquality.ru
 DOMAIN-SUFFIX,medlock.ru
 DOMAIN-SUFFIX,medrocket.me
@@ -1501,6 +1507,7 @@ DOMAIN-SUFFIX,reg.com
 DOMAIN-SUFFIX,reg.ru
 DOMAIN-SUFFIX,regard.ru
 DOMAIN-SUFFIX,regionvideo.ru
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN,reklama.mail.ru
 DOMAIN-SUFFIX,relap.mail.ru
 DOMAIN-SUFFIX,rencapbank.ru
@@ -1952,6 +1959,7 @@ DOMAIN-SUFFIX,tischenko.su
 DOMAIN-SUFFIX,tiwi.pro
 DOMAIN-SUFFIX,tkbbank.ru
 DOMAIN-SUFFIX,tmiaf.ru
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media
@@ -2168,6 +2176,7 @@ DOMAIN-SUFFIX,walderis.ru
 DOMAIN-SUFFIX,wallberis.ru
 DOMAIN-SUFFIX,warehouse.domains
 DOMAIN-SUFFIX,watchingthehawks.com
+DOMAIN-SUFFIX,wavesend.ru
 DOMAIN-SUFFIX,wb-bank.ru
 DOMAIN-SUFFIX,wb-basket.ru
 DOMAIN-SUFFIX,wb-cloud.ru
@@ -2357,6 +2366,9 @@ DOMAIN,xray.mail.ru
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,ya.ru
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru
+DOMAIN-SUFFIX,yadrocom.ru
 DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yaklass.ru
 DOMAIN-SUFFIX,yakutia.ru

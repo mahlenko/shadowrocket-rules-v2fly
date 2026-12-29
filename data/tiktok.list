@@ -1,10 +1,14 @@
 # NAME: TIKTOK
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-10-31 09:28:59
-# DOMAIN-SUFFIX: 34
+# UPDATED: 2026-12-29 10:42:29
+# DOMAIN-SUFFIX: 38
 # DOMAIN: 6
-# TOTAL: 40
+# TOTAL: 44
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,muscdn.com

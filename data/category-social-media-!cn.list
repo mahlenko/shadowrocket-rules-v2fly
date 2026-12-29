@@ -1,10 +1,10 @@
 # NAME: CATEGORY-SOCIAL-MEDIA-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-09-21 08:48:03
-# DOMAIN-SUFFIX: 612
-# DOMAIN: 15
-# TOTAL: 627
+# UPDATED: 2026-12-29 10:42:28
+# DOMAIN-SUFFIX: 614
+# DOMAIN: 17
+# TOTAL: 631
 DOMAIN-SUFFIX,9ineverse.com
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
 DOMAIN-SUFFIX,acheterfollowersinstagram.com
 DOMAIN,adblogger.vk.com
 DOMAIN,adblogger.vk.ru
+DOMAIN,ads-api.twitter.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN,ads.vk.com
 DOMAIN,ads.vk.ru
@@ -23,6 +24,7 @@ DOMAIN-SUFFIX,adv.vk.com
 DOMAIN,adv.vk.ru
 DOMAIN-SUFFIX,advancediddetection.com
 DOMAIN,advk.vk.ru
+DOMAIN-SUFFIX,alive.bar
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN,analytics.vk.ru
@@ -514,6 +516,7 @@ DOMAIN-SUFFIX,myfbfans.com
 DOMAIN-SUFFIX,newsfeed.com
 DOMAIN-SUFFIX,nextstop.com
 DOMAIN-SUFFIX,nijimiss.moe
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,odkl.ru
 DOMAIN-SUFFIX,odnoklasniki.by
 DOMAIN-SUFFIX,odnoklasniki.ua
@@ -584,6 +587,7 @@ DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,vk-analytics.ru

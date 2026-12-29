@@ -1,0 +1,17 @@
+# NAME: ROBOROCK
+# AUTHOR: Sergey Makhlenko
+# REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
+# UPDATED: 2026-12-29 10:42:29
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+DOMAIN-SUFFIX,roborock.cn
+DOMAIN-SUFFIX,roborock.com
+DOMAIN-SUFFIX,roborock.com.ru
+DOMAIN-SUFFIX,roborock.com.tw
+DOMAIN-SUFFIX,roborock.com.ua
+DOMAIN-SUFFIX,roborock.jp
+DOMAIN-SUFFIX,roborock.sg
+DOMAIN-SUFFIX,roborock.tw
+DOMAIN-SUFFIX,rockrobo.cn
+DOMAIN-SUFFIX,rockrobo.com
+DOMAIN-SUFFIX,rockrobo.net
