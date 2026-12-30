@@ -1,12 +1,14 @@
 # NAME: HBO
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-08-27 14:02:25
+# UPDATED: 2026-12-30 10:29:47
 # DOMAIN-SUFFIX: 65
-# TOTAL: 65
+# DOMAIN: 1
+# TOTAL: 66
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,discomax.com
 DOMAIN-SUFFIX,elpionero.es
 DOMAIN-SUFFIX,forthethrone.com
