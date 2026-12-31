@@ -1,11 +1,11 @@
 # NAME: CATEGORY-ADS-ALL
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-29 10:42:28
-# DOMAIN-SUFFIX: 632
+# UPDATED: 2026-12-31 10:29:08
+# DOMAIN-SUFFIX: 633
 # DOMAIN: 137
 # URL-REGEX: 1
-# TOTAL: 770
+# TOTAL: 771
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN-SUFFIX,1rx.io
@@ -135,6 +135,7 @@ DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN,adsapp.dahlmessenger.com
 DOMAIN,adsapp.stage.telega.info
 DOMAIN,adsapp.telega.info
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adsclick.qq.com
 DOMAIN,adsdk.yandex.ru

@@ -1,9 +1,9 @@
 # NAME: UMENG
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-05-23 10:07:37
-# DOMAIN-SUFFIX: 32
-# TOTAL: 32
+# UPDATED: 2026-12-31 10:29:10
+# DOMAIN-SUFFIX: 33
+# TOTAL: 33
 DOMAIN-SUFFIX,aaid.umeng.com
 DOMAIN-SUFFIX,alog.umeng.com
 DOMAIN-SUFFIX,alog.umengcloud.com
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,ccs.umeng.com
 DOMAIN-SUFFIX,cnlogs.umeng.com
 DOMAIN-SUFFIX,cnlogs.umengcloud.com
 DOMAIN-SUFFIX,cnzz.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,log.umtrack.com
 DOMAIN-SUFFIX,mobmore.com
 DOMAIN-SUFFIX,new-aaid.umeng.com

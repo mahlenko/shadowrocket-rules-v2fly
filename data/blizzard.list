@@ -1,10 +1,10 @@
 # NAME: BLIZZARD
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-08-12 04:53:23
-# DOMAIN-SUFFIX: 16
+# UPDATED: 2026-12-31 10:29:08
+# DOMAIN-SUFFIX: 17
 # DOMAIN: 9
-# TOTAL: 25
+# TOTAL: 26
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN,blizzard.nefficient.co.kr
@@ -15,6 +15,7 @@ DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,blzddistkr1-a.akamaihd.net
 DOMAIN,blzmedia-a.akamaihd.net
 DOMAIN,blznav.akamaized.net
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN,bnetcmsus-a.akamaihd.net
 DOMAIN,bnetproduct-a.akamaihd.net
 DOMAIN,bnetshopus.akamaized.net

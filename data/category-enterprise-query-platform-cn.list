@@ -1,9 +1,9 @@
 # NAME: CATEGORY-ENTERPRISE-QUERY-PLATFORM-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-05-23 10:07:36
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-31 10:29:09
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
 DOMAIN-SUFFIX,aiqicha.baidu.com
 DOMAIN-SUFFIX,aiqicha.cn
 DOMAIN-SUFFIX,aiqicha.com
@@ -12,7 +12,9 @@ DOMAIN-SUFFIX,qcc.com
 DOMAIN-SUFFIX,qichacha.com
 DOMAIN-SUFFIX,qichamao.com
 DOMAIN-SUFFIX,qixin.com
+DOMAIN-SUFFIX,qizhidao.com
 DOMAIN-SUFFIX,qyyjt.cn
+DOMAIN-SUFFIX,shuidi.cn
 DOMAIN-SUFFIX,tianyancha.com
 DOMAIN-SUFFIX,x315.com
 DOMAIN-SUFFIX,xcc.cn

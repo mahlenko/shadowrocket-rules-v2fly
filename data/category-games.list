@@ -1,11 +1,11 @@
 # NAME: CATEGORY-GAMES
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-29 10:42:28
-# DOMAIN-SUFFIX: 1007
+# UPDATED: 2026-12-31 10:29:09
+# DOMAIN-SUFFIX: 1010
 # DOMAIN: 100
 # URL-REGEX: 4
-# TOTAL: 1111
+# TOTAL: 1114
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,17173.com
@@ -147,6 +147,7 @@ DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,blzddistkr1-a.akamaihd.net
 DOMAIN,blzmedia-a.akamaihd.net
 DOMAIN,blznav.akamaized.net
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN,bnetcmsus-a.akamaihd.net
 DOMAIN,bnetproduct-a.akamaihd.net
 DOMAIN,bnetshopus.akamaized.net
@@ -396,6 +397,7 @@ DOMAIN-SUFFIX,huanle.com
 DOMAIN-SUFFIX,humancoexperience.com
 DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hyprsense.com
 DOMAIN-SUFFIX,i3839.com
 DOMAIN-SUFFIX,ihykb.com
@@ -488,6 +490,7 @@ DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
 DOMAIN-SUFFIX,makearmanotwar.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
 DOMAIN-SUFFIX,mariokart.cn

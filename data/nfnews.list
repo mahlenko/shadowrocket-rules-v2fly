@@ -1,0 +1,13 @@
+# NAME: NFNEWS
+# AUTHOR: Sergey Makhlenko
+# REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
+# UPDATED: 2026-12-31 10:29:10
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,infzm.com
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfnews.com
+DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfzmy.com
+DOMAIN-SUFFIX,oeeee.com
+DOMAIN-SUFFIX,southcn.com

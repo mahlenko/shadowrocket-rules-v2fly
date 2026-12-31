@@ -1,0 +1,20 @@
+# NAME: KINGDEE
+# AUTHOR: Sergey Makhlenko
+# REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
+# UPDATED: 2026-12-31 10:29:10
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+DOMAIN-SUFFIX,apusic.com
+DOMAIN-SUFFIX,bigdataxy.com
+DOMAIN-SUFFIX,cargeer.com
+DOMAIN-SUFFIX,guanyiyun.com
+DOMAIN-SUFFIX,jdy.com
+DOMAIN-SUFFIX,kdfpy.com
+DOMAIN-SUFFIX,kdzwy.com
+DOMAIN-SUFFIX,kingdee.com
+DOMAIN-SUFFIX,kingdeect.com
+DOMAIN-SUFFIX,kingdeepay.com
+DOMAIN-SUFFIX,wojiacloud.com
+DOMAIN-SUFFIX,yundeeiot.com
+DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,zhihuiji.cn

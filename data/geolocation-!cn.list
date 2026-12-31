@@ -1,11 +1,11 @@
 # NAME: GEOLOCATION-!CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-30 10:29:47
-# DOMAIN-SUFFIX: 24573
+# UPDATED: 2026-12-31 10:29:10
+# DOMAIN-SUFFIX: 24581
 # DOMAIN: 1445
 # URL-REGEX: 158
-# TOTAL: 26176
+# TOTAL: 26184
 URL-REGEX,(^|\.)13mei[5-7]\.buzz$
 URL-REGEX,(^|\.)18j[efg]\.life$
 URL-REGEX,(^|\.)18jmttios[0-9]{2}\.com$
@@ -1094,6 +1094,7 @@ DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN,adsapp.dahlmessenger.com
 DOMAIN,adsapp.stage.telega.info
 DOMAIN,adsapp.telega.info
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN,adsdk.yandex.ru
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
@@ -4211,6 +4212,7 @@ DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,blzddistkr1-a.akamaihd.net
 DOMAIN,blzmedia-a.akamaihd.net
 DOMAIN,blznav.akamaized.net
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bm-bank.ru
 DOMAIN-SUFFIX,bmi.ir
 DOMAIN-SUFFIX,bmia.org
@@ -10592,6 +10594,7 @@ DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
 DOMAIN,googleflights-cn.net
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googleoptimize-cn.com
@@ -16980,6 +16983,7 @@ DOMAIN-SUFFIX,nudekenya.com
 DOMAIN-SUFFIX,nudelive.com
 DOMAIN-SUFFIX,nudematurewomenpics.com
 DOMAIN-SUFFIX,nudemilfporn.com
+DOMAIN-SUFFIX,nudeov.com
 DOMAIN-SUFFIX,nudes7.com
 DOMAIN-SUFFIX,nudespree.com
 DOMAIN-SUFFIX,nudeteen.org
@@ -18894,6 +18898,7 @@ DOMAIN-SUFFIX,prostores.com
 DOMAIN-SUFFIX,prostores.com.cn
 DOMAIN-SUFFIX,prostudiobeatscybersale.com
 DOMAIN-SUFFIX,prothots.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,proton.me
 DOMAIN-SUFFIX,protondb.com
 DOMAIN-SUFFIX,protonmail.ch
@@ -20156,6 +20161,7 @@ DOMAIN-SUFFIX,screens-lab.jp
 DOMAIN-SUFFIX,screenwisetrends.com
 DOMAIN-SUFFIX,screenwisetrendspanel.com
 DOMAIN-SUFFIX,screw-my-wife.com
+DOMAIN-SUFFIX,scriptcat.org
 DOMAIN-SUFFIX,scripts-for-ucoz.ru
 DOMAIN-SUFFIX,scrolller.com
 DOMAIN-SUFFIX,sculpoly.com
@@ -22672,6 +22678,7 @@ DOMAIN-SUFFIX,tsumino.com
 DOMAIN-SUFFIX,tsundora.com
 DOMAIN-SUFFIX,tsuradou.noonvob.com
 DOMAIN-SUFFIX,tsyum.com
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttoverseaus.net
@@ -24578,6 +24585,7 @@ DOMAIN-SUFFIX,wordpress.com
 DOMAIN-SUFFIX,wordpress.net
 DOMAIN-SUFFIX,wordpress.org
 DOMAIN-SUFFIX,wordpress.tv
+DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,workplace.com
 DOMAIN-SUFFIX,workplaceusecases.com

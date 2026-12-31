@@ -1,9 +1,9 @@
 # NAME: CTRIP
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-07 09:51:53
-# DOMAIN-SUFFIX: 46
-# TOTAL: 46
+# UPDATED: 2026-12-31 10:29:09
+# DOMAIN-SUFFIX: 47
+# TOTAL: 47
 DOMAIN-SUFFIX,ak-p.tripcdn.com
 DOMAIN-SUFFIX,ak-s-cw.tripcdn.com
 DOMAIN-SUFFIX,ak-s.tripcdn.com
@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,hhtravel.com
 DOMAIN-SUFFIX,hhtravel.com.tw
 DOMAIN-SUFFIX,izuchebao.com
 DOMAIN-SUFFIX,lvtds.com
+DOMAIN-SUFFIX,occpay.com
 DOMAIN-SUFFIX,opsai.cn
 DOMAIN-SUFFIX,qunaer.com
 DOMAIN-SUFFIX,qunar.com

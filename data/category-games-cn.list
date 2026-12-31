@@ -1,11 +1,11 @@
 # NAME: CATEGORY-GAMES-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-01 20:45:47
-# DOMAIN-SUFFIX: 195
+# UPDATED: 2026-12-31 10:29:09
+# DOMAIN-SUFFIX: 197
 # DOMAIN: 2
 # URL-REGEX: 1
-# TOTAL: 198
+# TOTAL: 200
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,17173.com
 DOMAIN-SUFFIX,17173cdn.com
@@ -101,6 +101,7 @@ DOMAIN-SUFFIX,hero.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
 DOMAIN-SUFFIX,huanle.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,i3839.com
 DOMAIN-SUFFIX,ihykb.com
 DOMAIN-SUFFIX,img4399.com
@@ -121,6 +122,7 @@ DOMAIN-SUFFIX,lovengame.com
 DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,me4399.com
 DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,mhyurl.cn

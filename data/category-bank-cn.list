@@ -1,13 +1,14 @@
 # NAME: CATEGORY-BANK-CN
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-11-07 09:51:52
-# DOMAIN-SUFFIX: 60
-# TOTAL: 60
+# UPDATED: 2026-12-31 10:29:09
+# DOMAIN-SUFFIX: 66
+# TOTAL: 66
 DOMAIN-SUFFIX,95508.com
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,95516.net
 DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
 DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,bankcomm.com
 DOMAIN-SUFFIX,bankofbeijing.com.cn
@@ -26,19 +27,23 @@ DOMAIN-SUFFIX,chinaunionpay.net
 DOMAIN-SUFFIX,cib.com.cn
 DOMAIN-SUFFIX,citibank.com.cn
 DOMAIN-SUFFIX,cmbc.com.cn
+DOMAIN-SUFFIX,crbank.com.cn
 DOMAIN-SUFFIX,csxbank.com
 DOMAIN-SUFFIX,cup.com.cn
 DOMAIN-SUFFIX,cup62.cn
 DOMAIN-SUFFIX,fbank.com
+DOMAIN-SUFFIX,hsbank.com.cn
 DOMAIN-SUFFIX,hsbc.com.cn
 DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,hsbcqh.com.cn
 DOMAIN-SUFFIX,hxb.com.cn
 DOMAIN-SUFFIX,ibangbank.com
+DOMAIN-SUFFIX,jsbchina.cn
 DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,kshbank.cn
 DOMAIN-SUFFIX,ms-bank.cn
 DOMAIN-SUFFIX,mybank.cn
+DOMAIN-SUFFIX,nbcb.com.cn
 DOMAIN-SUFFIX,newupbank.com
 DOMAIN-SUFFIX,njcb.com.cn
 DOMAIN-SUFFIX,onebank.com.cn
@@ -46,6 +51,7 @@ DOMAIN-SUFFIX,psbc.com
 DOMAIN-SUFFIX,shrbank.com
 DOMAIN-SUFFIX,spdb.com.cn
 DOMAIN-SUFFIX,suningbank.com
+DOMAIN-SUFFIX,suzhoubank.com
 DOMAIN-SUFFIX,tctpwebankcdn.net
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpay.net

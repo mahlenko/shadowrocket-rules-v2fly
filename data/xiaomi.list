@@ -1,9 +1,9 @@
 # NAME: XIAOMI
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-20 09:12:17
-# DOMAIN-SUFFIX: 77
-# TOTAL: 77
+# UPDATED: 2026-12-31 10:29:10
+# DOMAIN-SUFFIX: 80
+# TOTAL: 80
 DOMAIN-SUFFIX,a.market.xiaomi.com
 DOMAIN-SUFFIX,account.xiaomi.com
 DOMAIN-SUFFIX,ad.intl.xiaomi.com
@@ -41,10 +41,12 @@ DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,mioffice.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,misc.in.duokanbox.com
 DOMAIN-SUFFIX,mitvos.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net
 DOMAIN-SUFFIX,stats.music.xiaomi.com
@@ -57,6 +59,7 @@ DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomi.cn
 DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,xiaomicp.com
 DOMAIN-SUFFIX,xiaomidns.cn
 DOMAIN-SUFFIX,xiaomidns.com

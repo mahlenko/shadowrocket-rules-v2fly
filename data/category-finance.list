@@ -1,10 +1,10 @@
 # NAME: CATEGORY-FINANCE
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-30 10:29:47
-# DOMAIN-SUFFIX: 1272
+# UPDATED: 2026-12-31 10:29:09
+# DOMAIN-SUFFIX: 1273
 # DOMAIN: 6
-# TOTAL: 1278
+# TOTAL: 1279
 DOMAIN-SUFFIX,114bank.co.jp
 DOMAIN-SUFFIX,2w.ru
 DOMAIN-SUFFIX,4c.ru
@@ -1064,6 +1064,7 @@ DOMAIN-SUFFIX,travelexch.com
 DOMAIN-SUFFIX,travelexmoneycard.com
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsukubabank.co.jp
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tuncommercialbank.com
 DOMAIN-SUFFIX,uab.com.mm
 DOMAIN-SUFFIX,ubrr.ru

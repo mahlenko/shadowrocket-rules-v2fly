@@ -1,10 +1,10 @@
 # NAME: ALIBABA
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-29 10:42:27
-# DOMAIN-SUFFIX: 466
+# UPDATED: 2026-12-31 10:29:08
+# DOMAIN-SUFFIX: 467
 # DOMAIN: 5
-# TOTAL: 471
+# TOTAL: 472
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,25pp.com
@@ -216,6 +216,7 @@ DOMAIN-SUFFIX,dratio.com
 DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,duanqu.com
 DOMAIN-SUFFIX,e.stat.ykimg.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,ele.to
 DOMAIN-SUFFIX,eleme.cn
