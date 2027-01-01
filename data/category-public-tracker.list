@@ -1,10 +1,10 @@
 # NAME: CATEGORY-PUBLIC-TRACKER
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-24 10:01:11
-# DOMAIN-SUFFIX: 72
+# UPDATED: 2027-01-01 10:52:31
+# DOMAIN-SUFFIX: 73
 # DOMAIN: 197
-# TOTAL: 269
+# TOTAL: 270
 DOMAIN-SUFFIX,004430.xyz
 DOMAIN-SUFFIX,0123456789nonexistent.com
 DOMAIN,0d.kebhana.mx
@@ -87,6 +87,7 @@ DOMAIN,open.stealth.si
 DOMAIN,open.touki.ru
 DOMAIN,open.tracker.cl
 DOMAIN,open.trackerlist.xyz
+DOMAIN-SUFFIX,opentor.org
 DOMAIN,opentracker.cc
 DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org

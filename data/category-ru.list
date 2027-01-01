@@ -1,10 +1,10 @@
 # NAME: CATEGORY-RU
 # AUTHOR: Sergey Makhlenko
 # REPO: https://github.com/mahlenko/shadowrocket-rules-v2fly
-# UPDATED: 2026-12-31 10:29:09
-# DOMAIN-SUFFIX: 2254
+# UPDATED: 2027-01-01 10:52:31
+# DOMAIN-SUFFIX: 2256
 # DOMAIN: 236
-# TOTAL: 2490
+# TOTAL: 2492
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
@@ -132,6 +132,7 @@ DOMAIN-SUFFIX,ako.ru
 DOMAIN-SUFFIX,akzs.ru
 DOMAIN-SUFFIX,albank.ru
 DOMAIN-SUFFIX,alefbank.com
+DOMAIN-SUFFIX,alfa.fp.f6.security
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
 DOMAIN-SUFFIX,alfabank.sale
@@ -2168,6 +2169,7 @@ DOMAIN-SUFFIX,vsrf.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
+DOMAIN-SUFFIX,vtb.fp.f6.security
 DOMAIN-SUFFIX,vtb.ru
 DOMAIN-SUFFIX,vtbbo.ru
 DOMAIN-SUFFIX,vtbglobalperspectives.com
